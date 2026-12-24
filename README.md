@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Abhishek Santhosh
 
-<!--
-**abhixhek7/abhixhek7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electronics & Computer Engineering @ MIT Bengaluru
 
-Here are some ideas to get you started:
+Building with AI, code & curiosity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+### [Student Management System](https://github.com/abhixhek7/student-management-system)
+A console-based student management system built with Python, MySQL and OOP.
+
+### [FIRST LIGHT](https://github.com/abhixhek7/first-light)
+Overnight test review with Omega, Tiron and SonarQube Cloud.
+
+### [FIRST LIGHT target](https://github.com/abhixhek7/first-light-target)
+An independent test target derived from toss/es-toolkit.
+
+## Technologies in my projects
+
+Python · MySQL · TypeScript
